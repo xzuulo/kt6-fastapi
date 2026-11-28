@@ -12,9 +12,9 @@ docker compose up --build
 
 После запуска доступны:
 
-- API: kt6-fastapi-production.up.railway.app
-- Swagger: kt6-fastapi-production.up.railway.app/docs
-- Проверка подключений: kt6-fastapi-production.up.railway.app/health
+- API: https://kt6-fastapi-production.up.railway.app
+- Swagger: https://kt6-fastapi-production.up.railway.app/docs
+- Проверка подключений: https://kt6-fastapi-production.up.railway.app/health
 
 Остановка контейнеров:
 
