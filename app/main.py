@@ -26,6 +26,8 @@ def get_connection():
 redis_client = redis.Redis(
     host=os.getenv("REDIS_HOST", "localhost"),
     port=int(os.getenv("REDIS_PORT", "6379")),
+    username=os.getenv("REDIS_USERNAME") or None,
+    password=os.getenv("REDIS_PASSWORD") or None,
     decode_responses=True,
     socket_connect_timeout=3,
 )
