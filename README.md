@@ -12,9 +12,9 @@ docker compose up --build
 
 После запуска доступны:
 
-- API: http://localhost:8000
-- Swagger: http://localhost:8000/docs
-- Проверка подключений: http://localhost:8000/health
+- API: kt6-fastapi-production.up.railway.app
+- Swagger: kt6-fastapi-production.up.railway.app/docs
+- Проверка подключений: kt6-fastapi-production.up.railway.app/health
 
 Остановка контейнеров:
 
